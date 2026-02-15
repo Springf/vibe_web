@@ -1,0 +1,16 @@
+{
+  "name": "vibe_web",
+  "version": "1.0.0",
+  "description": "Technical Event Schedule Website for TechVibe 2026",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
